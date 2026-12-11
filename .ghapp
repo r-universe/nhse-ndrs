@@ -1,0 +1,10 @@
+{
+  "id": 191652379,
+  "created_at": "2026-12-11T12:21:47.000Z",
+  "repository_selection": "selected",
+  "permissions": {
+    "metadata": "read",
+    "statuses": "write"
+  },
+  "repositories": ["NDRSAUtils", "NDRSADataViz", "NDRSAAnalysis", "NDRSAquerystrings"]
+}
